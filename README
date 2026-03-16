@@ -1,0 +1,19 @@
+### Install Typescript
+npm install -g typescript
+
+### encrypt and run ts file
+tsc app.ts (app.ts is the file name)
+
+### continuous encrypt and run ts file
+tsc -w app.ts
+
+### config
+we can config js using this json file 
+{
+    "compilerOptions":{
+        "target": "es6"
+    }
+}
+
+### continuous encrypt and run ts files all time
+tsc -w
